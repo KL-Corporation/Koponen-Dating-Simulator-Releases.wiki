@@ -1,5 +1,3 @@
-<img src="https://i.imgur.com/kVjnUHx.png" align="right" style="height: 132px"/>
-
 # KDS Modding Wiki
 Hello and welcome to the KDS Modding Wiki!
 We hope you find all the infomation you need here :)
