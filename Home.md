@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/kVjnUHx.png" align="right" style="width: 64px"/>
+<img src="https://imgur.com/kVjnUHx.png" align="right" style="width: 64px"/>
 
 # KDS Modding Wiki
 Hello and welcome to the KDS Modding Wiki!
